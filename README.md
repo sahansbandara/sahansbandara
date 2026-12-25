@@ -1,9 +1,7 @@
-<!-- CYBERPUNK HEADER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img src="assets/banner-light.svg" width="100%" alt="Sahan Sandaruwan — Software Engineering, AI, and Automation" />
-</picture>
+<!-- PORTFOLIO HERO -->
+<a href="https://imsahans.com">
+  <img src="assets/portfolio-hero.png" width="100%" alt="Sahan Sandaruwan: I build websites, bots and the automation behind them. Visit imsahans.com" />
+</a>
 
 I'm **Sahan Sandaruwan**, a **Software Engineering undergraduate at SLIIT** focused on building full-stack platforms, AI-powered applications, and automation tools.
 
